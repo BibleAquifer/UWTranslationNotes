@@ -251,11 +251,11 @@
 ],
 "acai": [
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Chosen",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Roh Kudus"
+"preferred_label": "orang pilihan"
 },
 {
 "id": "keyterm:Command",
@@ -265,11 +265,11 @@
 "preferred_label": "memerintahkan"
 },
 {
-"id": "keyterm:Chosen",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "orang pilihan"
+"preferred_label": "Roh Kudus"
 }
 ]
 }
@@ -304,11 +304,11 @@
 ],
 "acai": [
 {
-"id": "deity:HolySpirit",
-"type": "deity",
+"id": "keyterm:Chosen",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Roh Kudus"
+"preferred_label": "orang pilihan"
 },
 {
 "id": "keyterm:Command",
@@ -318,11 +318,11 @@
 "preferred_label": "memerintahkan"
 },
 {
-"id": "keyterm:Chosen",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "orang pilihan"
+"preferred_label": "Roh Kudus"
 }
 ]
 }
@@ -357,18 +357,18 @@
 ],
 "acai": [
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Roh Kudus"
-},
-{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "berdoa"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Roh Kudus"
 }
 ]
 }
@@ -458,6 +458,44 @@
 }
 },
 {
+"content_id": "629608",
+"reference_id": 138887,
+"version": "1.0.4",
+"title": "Kisah Para Rasul 16:9 (#1)",
+"media_type": "Text",
+"index_reference": "44016009",
+"language": "ind",
+"review_level": "None",
+"content": "<p><strong>&quot;Menyeberanglah ke mari (ke Makedonia)&quot;</strong></p><p>Maksudnya adalah Paulus harus menyeberangi <strong>laut</strong> untuk sampai ke <strong>Makedonia</strong>. Jika informasi ini akan membantu pembaca, Anda dapat menyertakannya dalam terjemahan. Terjemahan alternatif: “Datanglah ke Makedonia di seberang laut”</p><p>Lihat: <data class=\"resource-ref\" data-content-id=\"727531\" data-resource-code=\"UWTranslationManual\" data-language=\"ind\">Membuat Hal-Hal yang Dianggap Sudah Diketahui dan Informasi Tersirat menjadi Tersurat</data></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "44016009",
+"start_ref_usfm": "ACT 16:9",
+"end_ref": "44016009",
+"end_ref_usfm": "ACT 16:9"
+}
+],
+"resource": [
+{
+"reference_id": "26697",
+"content_id": "727531",
+"resource_code": "UWTranslationManual",
+"label": "Membuat Hal-Hal yang Dianggap Sudah Diketahui dan Informasi Tersirat menjadi Tersurat",
+"language": "ind"
+},
+{
+"reference_id": 26688,
+"content_id": 727523,
+"resource_code": "UWTranslationNotes",
+"label": "Membuat Pengetahuan yang Diasumsikan dan Informasi Tersirat Menjadi Jelas",
+"language": "ind"
+}
+],
+"acai": []
+}
+},
+{
 "content_id": "629643",
 "reference_id": 138922,
 "version": "1.0.4",
@@ -487,11 +525,11 @@
 ],
 "acai": [
 {
-"id": "person:Jesus.2",
+"id": "person:Paul",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Yesus"
+"preferred_label": "Paulus"
 },
 {
 "id": "keyterm:Name",
@@ -501,13 +539,44 @@
 "preferred_label": "nama"
 },
 {
-"id": "person:Paul",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Paulus"
+"preferred_label": "Yesus"
 }
 ]
+}
+},
+{
+"content_id": "630333",
+"reference_id": 139612,
+"version": "1.0.4",
+"title": "Kisah Para Rasul 22:13 (#5)",
+"media_type": "Text",
+"index_reference": "44022013",
+"language": "ind",
+"review_level": "None",
+"content": "<p><strong>&quot;Seketika itu juga&quot;</strong></p><p>Dalam bahasa Yunani, kata &apos;jam&apos; merupakan satuan waktu yang paling singkat. Dalam konteks ini, istilah tersebut tidak merujuk pada jam literal 60 menit, tetapi pada waktu terpendek yang dapat dibayangkan. Jika ini membantu dalam bahasa Anda, Anda dapat menyatakan maknanya dengan jelas. Terjemahan alternatif: “tepat pada saat itu”.</p><p>Lihat: <data class=\"resource-ref\" data-content-id=\"727531\" data-resource-code=\"UWTranslationManual\" data-language=\"ind\">Ungkapan</data></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "44022013",
+"start_ref_usfm": "ACT 22:13",
+"end_ref": "44022013",
+"end_ref_usfm": "ACT 22:13"
+}
+],
+"resource": [
+{
+"reference_id": "26697",
+"content_id": "727531",
+"resource_code": "UWTranslationManual",
+"label": "Ungkapan",
+"language": "ind"
+}
+],
+"acai": []
 }
 },
 {
@@ -519,7 +588,7 @@
 "index_reference": "44023001",
 "language": "ind",
 "review_level": "None",
-"content": "<p><strong>&quot;Hai saudara-saudaraku&quot;</strong></p><p>Ini adalah bentuk sapaan idiomatik. Gunakan cara yang alami dalam bahasa Anda untuk merujuk pada kelompok orang tertentu. Terjemahan alternatif: &quot;saudara-saudaraku&quot;.</p><p>Lihat: <data class=\"resource-ref\" data-content-id=\"727531\" data-resource-code=\"UWTranslationManual\" data-language=\"ind\">Ungkapan</data></p>",
+"content": "<p><strong><span style='direction: ltr;'>ἀδελφοί</span></strong></p><p><strong>&quot;Hai saudara-saudaraku&quot;</strong></p><p>Ini adalah bentuk sapaan idiomatik. Gunakan cara yang alami dalam bahasa Anda untuk merujuk pada kelompok orang tertentu. Terjemahan alternatif: &quot;saudara-saudaraku&quot;.</p><p>Lihat: <data class=\"resource-ref\" data-content-id=\"727531\" data-resource-code=\"UWTranslationManual\" data-language=\"ind\">Ungkapan</data></p>",
 "associations": {
 "passage": [
 {
@@ -542,6 +611,73 @@
 "content_id": 727537,
 "resource_code": "UWTranslationNotes",
 "label": "Metafora",
+"language": "ind"
+}
+],
+"acai": [
+{
+"id": "person:Paul",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Paulus"
+},
+{
+"id": "keyterm:Good",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "baik"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "TUHAN"
+},
+{
+"id": "keyterm:Conscience",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "hati nurani"
+},
+{
+"id": "keyterm:Live.3",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "hidup"
+}
+]
+}
+},
+{
+"content_id": "630846",
+"reference_id": 140125,
+"version": "1.0.4",
+"title": "Kisah Para Rasul 28:27 (#10)",
+"media_type": "Text",
+"index_reference": "44028027",
+"language": "ind",
+"review_level": "None",
+"content": "<p><strong>&quot;&quot;</strong><span><strong>... mereka melihat dengan matanya dan mendengar dengan telinganya</strong></span><strong>&quot;</strong></p><p>Kedua frasa ini memiliki arti yang serupa. Jika bermanfaat bagi pembaca Anda, Anda dapat menggabungkannya. Terjemahan alternatif: &quot;... mereka dapat menggunakan indra mereka&quot;</p><p>Lihat: <data class=\"resource-ref\" data-content-id=\"727541\" data-resource-code=\"UWTranslationManual\" data-language=\"ind\">Paralelisme</data></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "44028027",
+"start_ref_usfm": "ACT 28:27",
+"end_ref": "44028027",
+"end_ref_usfm": "ACT 28:27"
+}
+],
+"resource": [
+{
+"reference_id": "26713",
+"content_id": "727541",
+"resource_code": "UWTranslationManual",
+"label": "Paralelisme",
 "language": "ind"
 }
 ],
