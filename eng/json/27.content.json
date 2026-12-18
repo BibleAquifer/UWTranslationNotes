@@ -82,25 +82,11 @@
 "preferred_label": "Jehoiakim"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
+"id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
+"preferred_label": "Nebuchadnezzar"
 },
 {
 "id": "group:Judah",
@@ -110,11 +96,25 @@
 "preferred_label": "Tribe of Judah"
 },
 {
-"id": "person:Nebuchadnezzar",
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
+"preferred_label": "Judah"
 }
 ]
 }
@@ -156,20 +156,6 @@
 "preferred_label": "Shinar"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
-"id": "person:Jehoiakim",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jehoiakim"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -182,6 +168,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
+},
+{
+"id": "person:Jehoiakim",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jehoiakim"
 },
 {
 "id": "realia:House",
@@ -230,20 +230,6 @@
 "preferred_label": "Shinar"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
-"id": "person:Jehoiakim",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jehoiakim"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -256,6 +242,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
+},
+{
+"id": "person:Jehoiakim",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jehoiakim"
 },
 {
 "id": "realia:House",
@@ -304,20 +304,6 @@
 "preferred_label": "Shinar"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
-"id": "person:Jehoiakim",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jehoiakim"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -330,6 +316,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
+},
+{
+"id": "person:Jehoiakim",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jehoiakim"
 },
 {
 "id": "realia:House",
@@ -608,18 +608,18 @@
 "preferred_label": "Chaldeans"
 },
 {
-"id": "keyterm:Strength",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Strength"
+"preferred_label": "Ability"
 },
 {
-"id": "keyterm:Perceive",
-"type": "keyterm",
+"id": "place:Chaldea",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Perceive"
+"preferred_label": "Chaldea"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -629,11 +629,11 @@
 "preferred_label": "Have Insight"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Perceive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Ability"
+"preferred_label": "Perceive"
 },
 {
 "id": "keyterm:Intention",
@@ -643,11 +643,11 @@
 "preferred_label": "Intention"
 },
 {
-"id": "place:Chaldea",
-"type": "place",
+"id": "keyterm:Strength",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldea"
+"preferred_label": "Strength"
 },
 {
 "id": "realia:Scroll",
@@ -696,18 +696,18 @@
 "preferred_label": "Chaldeans"
 },
 {
-"id": "keyterm:Strength",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Strength"
+"preferred_label": "Ability"
 },
 {
-"id": "keyterm:Perceive",
-"type": "keyterm",
+"id": "place:Chaldea",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Perceive"
+"preferred_label": "Chaldea"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -717,11 +717,11 @@
 "preferred_label": "Have Insight"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Perceive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Ability"
+"preferred_label": "Perceive"
 },
 {
 "id": "keyterm:Intention",
@@ -731,11 +731,11 @@
 "preferred_label": "Intention"
 },
 {
-"id": "place:Chaldea",
-"type": "place",
+"id": "keyterm:Strength",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldea"
+"preferred_label": "Strength"
 },
 {
 "id": "realia:Scroll",
@@ -784,18 +784,18 @@
 "preferred_label": "Chaldeans"
 },
 {
-"id": "keyterm:Strength",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Strength"
+"preferred_label": "Ability"
 },
 {
-"id": "keyterm:Perceive",
-"type": "keyterm",
+"id": "place:Chaldea",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Perceive"
+"preferred_label": "Chaldea"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -805,11 +805,11 @@
 "preferred_label": "Have Insight"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Perceive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Ability"
+"preferred_label": "Perceive"
 },
 {
 "id": "keyterm:Intention",
@@ -819,11 +819,11 @@
 "preferred_label": "Intention"
 },
 {
-"id": "place:Chaldea",
-"type": "place",
+"id": "keyterm:Strength",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldea"
+"preferred_label": "Strength"
 },
 {
 "id": "realia:Scroll",
@@ -872,18 +872,18 @@
 "preferred_label": "Chaldeans"
 },
 {
-"id": "keyterm:Strength",
+"id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Strength"
+"preferred_label": "Ability"
 },
 {
-"id": "keyterm:Perceive",
-"type": "keyterm",
+"id": "place:Chaldea",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Perceive"
+"preferred_label": "Chaldea"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -893,11 +893,11 @@
 "preferred_label": "Have Insight"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Perceive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Ability"
+"preferred_label": "Perceive"
 },
 {
 "id": "keyterm:Intention",
@@ -907,11 +907,11 @@
 "preferred_label": "Intention"
 },
 {
-"id": "place:Chaldea",
-"type": "place",
+"id": "keyterm:Strength",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldea"
+"preferred_label": "Strength"
 },
 {
 "id": "realia:Scroll",
@@ -953,18 +953,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -999,18 +999,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -1045,18 +1045,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -1091,18 +1091,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -1137,13 +1137,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:Azariah.20",
 "type": "person",
 "confidence": 0.8,
@@ -1151,11 +1144,11 @@
 "preferred_label": "Azariah"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Daniel.3",
 "type": "person",
-"confidence": 0.6,
+"confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "Judah"
+"preferred_label": "Daniel"
 },
 {
 "id": "person:Mishael.3",
@@ -1177,6 +1170,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Hananiah"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -1211,13 +1211,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.8,
@@ -1230,6 +1223,13 @@
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "person:Daniel.3",
@@ -1271,13 +1271,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.8,
@@ -1290,6 +1283,13 @@
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "person:Daniel.3",
@@ -1331,13 +1331,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Stain",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1345,11 +1338,11 @@
 "preferred_label": "Defile"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Vine"
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Wine",
@@ -1357,6 +1350,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -1391,13 +1391,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Stain",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1405,11 +1398,11 @@
 "preferred_label": "Defile"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Vine"
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Wine",
@@ -1417,6 +1410,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -1451,13 +1451,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Stain",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1465,11 +1458,11 @@
 "preferred_label": "Defile"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Vine"
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Wine",
@@ -1477,6 +1470,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -1511,11 +1511,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Kindness",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Kindness"
 },
 {
 "id": "deity:Lord",
@@ -1525,11 +1525,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "keyterm:Kindness",
-"type": "keyterm",
+"id": "person:Daniel.3",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Kindness"
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1564,11 +1564,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Kindness",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Kindness"
 },
 {
 "id": "deity:Lord",
@@ -1578,11 +1578,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "keyterm:Kindness",
-"type": "keyterm",
+"id": "person:Daniel.3",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Kindness"
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1617,11 +1617,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Kindness",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Kindness"
 },
 {
 "id": "deity:Lord",
@@ -1631,11 +1631,11 @@
 "preferred_label": "LORD"
 },
 {
-"id": "keyterm:Kindness",
-"type": "keyterm",
+"id": "person:Daniel.3",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Kindness"
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1670,18 +1670,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Public Official"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1716,18 +1716,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Public Official"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1762,18 +1762,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Public Official"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1808,18 +1808,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:GenericOfficial",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Public Official"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -1861,6 +1861,13 @@
 "preferred_label": "Melzar"
 },
 {
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
+},
+{
 "id": "person:Daniel.3",
 "type": "person",
 "confidence": 0.6,
@@ -1873,13 +1880,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
 },
 {
 "id": "person:Hananiah.15",
@@ -2176,18 +2176,18 @@
 "preferred_label": "Melzar"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -2222,18 +2222,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:HaveInsight",
-"type": "keyterm",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Have Insight"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Ability"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Have Insight"
 },
 {
 "id": "person:Daniel.3",
@@ -2374,20 +2374,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -2400,6 +2386,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -2434,20 +2434,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -2460,6 +2446,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -2494,20 +2494,6 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -2520,6 +2506,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -2561,18 +2561,18 @@
 "preferred_label": "Understanding"
 },
 {
-"id": "keyterm:Conjurer",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Conjurer"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Ability"
+},
+{
+"id": "keyterm:Conjurer",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Conjurer"
 }
 ]
 }
@@ -2614,18 +2614,18 @@
 "preferred_label": "Understanding"
 },
 {
-"id": "keyterm:Conjurer",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Conjurer"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Ability"
+},
+{
+"id": "keyterm:Conjurer",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Conjurer"
 }
 ]
 }
@@ -2667,18 +2667,18 @@
 "preferred_label": "Understanding"
 },
 {
-"id": "keyterm:Conjurer",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Conjurer"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Ability"
+},
+{
+"id": "keyterm:Conjurer",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Conjurer"
 }
 ]
 }
@@ -4074,18 +4074,18 @@
 "preferred_label": "Arioch"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "place:Babylon",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Babylon"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -4127,18 +4127,18 @@
 "preferred_label": "Arioch"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "place:Babylon",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Babylon"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -4212,18 +4212,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "place:Babylon",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Babylon"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -4258,18 +4258,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "place:Babylon",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Babylon"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -4902,18 +4902,18 @@
 "preferred_label": "Arioch"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "place:Babylon",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Babylon"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -4955,6 +4955,13 @@
 "preferred_label": "Arioch"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -4967,13 +4974,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -5015,6 +5015,13 @@
 "preferred_label": "Arioch"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -5027,13 +5034,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -5075,6 +5075,13 @@
 "preferred_label": "Arioch"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -5087,13 +5094,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -5135,6 +5135,13 @@
 "preferred_label": "Arioch"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -5147,13 +5154,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -5786,18 +5786,18 @@
 ],
 "acai": [
 {
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Threshing Floor"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:ThreshingFloor",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Threshing Floor"
 }
 ]
 }
@@ -5832,18 +5832,18 @@
 ],
 "acai": [
 {
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Threshing Floor"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:ThreshingFloor",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Threshing Floor"
 }
 ]
 }
@@ -5878,18 +5878,18 @@
 ],
 "acai": [
 {
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Threshing Floor"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:ThreshingFloor",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Threshing Floor"
 }
 ]
 }
@@ -6723,18 +6723,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -6808,18 +6808,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "place:Babylon",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Babylon"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -6854,6 +6854,13 @@
 ],
 "acai": [
 {
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
+},
+{
 "id": "person:Daniel.3",
 "type": "person",
 "confidence": 0.6,
@@ -6868,25 +6875,18 @@
 "preferred_label": "Mishael"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Hananiah"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 }
 ]
 }
@@ -6944,18 +6944,18 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
 "id": "place:Dura",
 "type": "place",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Dura"
+},
+{
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
 },
 {
 "id": "place:Babylon",
@@ -7004,18 +7004,18 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
 "id": "place:Dura",
 "type": "place",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Dura"
+},
+{
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
 },
 {
 "id": "place:Babylon",
@@ -7064,18 +7064,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Offering"
-},
-{
 "id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Offering"
 }
 ]
 }
@@ -7110,18 +7110,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Offering"
-},
-{
 "id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Offering"
 }
 ]
 }
@@ -7294,11 +7294,11 @@
 "preferred_label": "Nebuchadnezzar"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -7308,11 +7308,11 @@
 "preferred_label": "Rams Horn"
 },
 {
-"id": "realia:Lute",
+"id": "realia:Lyre",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lute"
+"preferred_label": "Lyre"
 }
 ]
 }
@@ -7368,11 +7368,11 @@
 "preferred_label": "Nebuchadnezzar"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -7382,11 +7382,11 @@
 "preferred_label": "Rams Horn"
 },
 {
-"id": "realia:Lute",
+"id": "realia:Lyre",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lute"
+"preferred_label": "Lyre"
 }
 ]
 }
@@ -7490,11 +7490,11 @@
 "preferred_label": "Nebuchadnezzar"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -7504,18 +7504,18 @@
 "preferred_label": "Rams Horn"
 },
 {
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Lyre"
+},
+{
 "id": "realia:Flute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Flute"
-},
-{
-"id": "realia:Lute",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Lute"
 }
 ]
 }
@@ -7557,11 +7557,11 @@
 "preferred_label": "Nebuchadnezzar"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -7571,18 +7571,18 @@
 "preferred_label": "Rams Horn"
 },
 {
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Lyre"
+},
+{
 "id": "realia:Flute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Flute"
-},
-{
-"id": "realia:Lute",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Lute"
 }
 ]
 }
@@ -7624,18 +7624,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jews"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jews"
 }
 ]
 }
@@ -7677,18 +7677,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jews"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jews"
 }
 ]
 }
@@ -7730,18 +7730,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jews"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jews"
 }
 ]
 }
@@ -7875,18 +7875,18 @@
 "preferred_label": "Jews"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "person:Azariah.20",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Azariah"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 }
 ]
 }
@@ -7942,18 +7942,18 @@
 "preferred_label": "Jews"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "person:Azariah.20",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Azariah"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 }
 ]
 }
@@ -7988,20 +7988,6 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8009,11 +7995,25 @@
 "preferred_label": "Hananiah"
 },
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8055,11 +8055,11 @@
 "preferred_label": "Bagpipe"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -8069,18 +8069,18 @@
 "preferred_label": "Rams Horn"
 },
 {
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Lyre"
+},
+{
 "id": "realia:Flute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Flute"
-},
-{
-"id": "realia:Lute",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Lute"
 }
 ]
 }
@@ -8122,11 +8122,11 @@
 "preferred_label": "Bagpipe"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -8136,18 +8136,18 @@
 "preferred_label": "Rams Horn"
 },
 {
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Lyre"
+},
+{
 "id": "realia:Flute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Flute"
-},
-{
-"id": "realia:Lute",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Lute"
 }
 ]
 }
@@ -8189,11 +8189,11 @@
 "preferred_label": "Bagpipe"
 },
 {
-"id": "realia:Lyre",
+"id": "realia:Lute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "Lyre"
+"preferred_label": "Lute"
 },
 {
 "id": "realia:RamsHorn",
@@ -8203,18 +8203,18 @@
 "preferred_label": "Rams Horn"
 },
 {
+"id": "realia:Lyre",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Lyre"
+},
+{
 "id": "realia:Flute",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Flute"
-},
-{
-"id": "realia:Lute",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Lute"
 }
 ]
 }
@@ -8373,20 +8373,6 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8394,11 +8380,25 @@
 "preferred_label": "Hananiah"
 },
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8433,20 +8433,6 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8454,11 +8440,25 @@
 "preferred_label": "Hananiah"
 },
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8493,20 +8493,6 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8514,11 +8500,25 @@
 "preferred_label": "Hananiah"
 },
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8553,20 +8553,6 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8574,11 +8560,25 @@
 "preferred_label": "Hananiah"
 },
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8613,20 +8613,6 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8634,11 +8620,25 @@
 "preferred_label": "Hananiah"
 },
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8673,13 +8673,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8692,6 +8685,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8757,13 +8757,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -8776,6 +8769,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 }
 ]
 }
@@ -8903,6 +8903,20 @@
 ],
 "acai": [
 {
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
+},
+{
 "id": "person:Mishael.3",
 "type": "person",
 "confidence": 0.6,
@@ -8915,20 +8929,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "LORD"
-},
-{
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
 },
 {
 "id": "person:Hananiah.15",
@@ -9008,18 +9008,18 @@
 "preferred_label": "Azariah"
 },
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Hananiah"
+},
+{
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
 },
 {
 "id": "person:Mishael.3",
@@ -9068,18 +9068,18 @@
 "preferred_label": "Azariah"
 },
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Hananiah"
+},
+{
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
 },
 {
 "id": "person:Mishael.3",
@@ -9121,13 +9121,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -9140,6 +9133,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "realia:House",
@@ -9181,13 +9181,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -9200,6 +9193,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "realia:House",
@@ -9241,13 +9241,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -9260,6 +9253,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "realia:House",
@@ -9301,13 +9301,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -9320,6 +9313,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "realia:House",
@@ -9361,13 +9361,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -9380,6 +9373,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "realia:House",
@@ -9421,13 +9421,6 @@
 ],
 "acai": [
 {
-"id": "person:Azariah.20",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Azariah"
-},
-{
 "id": "person:Hananiah.15",
 "type": "person",
 "confidence": 0.6,
@@ -9440,6 +9433,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Mishael"
+},
+{
+"id": "person:Azariah.20",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Azariah"
 },
 {
 "id": "realia:House",
@@ -11073,18 +11073,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -11119,18 +11119,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -11855,18 +11855,18 @@
 ],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Nebuchadnezzar"
-},
-{
 "id": "deity:Voice",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "A Disembodied Voice"
+},
+{
+"id": "person:Nebuchadnezzar",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Nebuchadnezzar"
 }
 ]
 }
@@ -12907,18 +12907,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 },
 {
 "id": "realia:PurpleCloth",
@@ -12967,18 +12967,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 },
 {
 "id": "realia:PurpleCloth",
@@ -13027,18 +13027,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 },
 {
 "id": "realia:PurpleCloth",
@@ -13087,18 +13087,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 },
 {
 "id": "realia:PurpleCloth",
@@ -13147,18 +13147,18 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "place:Babylon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Babylon"
-},
-{
 "id": "group:Astrologer",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Astrologers"
+},
+{
+"id": "place:Babylon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Babylon"
 },
 {
 "id": "realia:PurpleCloth",
@@ -13900,6 +13900,13 @@
 ],
 "acai": [
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -13912,13 +13919,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -13953,6 +13953,13 @@
 ],
 "acai": [
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -13965,13 +13972,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -14006,6 +14006,13 @@
 ],
 "acai": [
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -14018,13 +14025,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -14526,18 +14526,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Nebuchadnezzar"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -15168,18 +15168,18 @@
 ],
 "acai": [
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -15214,18 +15214,18 @@
 ],
 "acai": [
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -15260,18 +15260,18 @@
 ],
 "acai": [
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -15306,18 +15306,18 @@
 ],
 "acai": [
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Money"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -15570,11 +15570,11 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medan"
+"preferred_label": "Medes"
 },
 {
 "id": "group:Persia",
@@ -15584,18 +15584,18 @@
 "preferred_label": "Persians"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medes"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Persia"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 }
 ]
 }
@@ -15630,11 +15630,11 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medan"
+"preferred_label": "Medes"
 },
 {
 "id": "group:Persia",
@@ -15644,18 +15644,18 @@
 "preferred_label": "Persians"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medes"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Persia"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 }
 ]
 }
@@ -15690,11 +15690,11 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medan"
+"preferred_label": "Medes"
 },
 {
 "id": "group:Persia",
@@ -15704,18 +15704,18 @@
 "preferred_label": "Persians"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medes"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Persia"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 }
 ]
 }
@@ -15750,11 +15750,11 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medan"
+"preferred_label": "Medes"
 },
 {
 "id": "group:Persia",
@@ -15764,18 +15764,18 @@
 "preferred_label": "Persians"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medes"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Persia"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 }
 ]
 }
@@ -15969,18 +15969,18 @@
 ],
 "acai": [
 {
-"id": "person:Darius.3",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Darius"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "person:Darius.3",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Darius"
 },
 {
 "id": "person:Medan",
@@ -16357,18 +16357,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "group:GenericOfficials",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Public Officials"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -16403,18 +16403,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "group:GenericOfficials",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Public Officials"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -16566,11 +16566,11 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medan"
+"preferred_label": "Medes"
 },
 {
 "id": "group:Persia",
@@ -16580,18 +16580,18 @@
 "preferred_label": "Persians"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medes"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Persia"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 }
 ]
 }
@@ -16679,18 +16679,18 @@
 "preferred_label": "Daniel"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Window"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -16739,18 +16739,18 @@
 "preferred_label": "Daniel"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Window"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -16799,18 +16799,18 @@
 "preferred_label": "Daniel"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "House"
-},
-{
 "id": "realia:Window",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Window"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "House"
 }
 ]
 }
@@ -16845,18 +16845,18 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medan"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "group:Persia",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Persians"
 },
 {
 "id": "place:Persia",
@@ -16866,11 +16866,11 @@
 "preferred_label": "Persia"
 },
 {
-"id": "group:Persia",
-"type": "group",
+"id": "person:Medan",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Persians"
+"preferred_label": "Medan"
 },
 {
 "id": "fauna:Lion",
@@ -16912,18 +16912,18 @@
 ],
 "acai": [
 {
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medan"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "group:Persia",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Persians"
 },
 {
 "id": "place:Persia",
@@ -16933,11 +16933,11 @@
 "preferred_label": "Persia"
 },
 {
-"id": "group:Persia",
-"type": "group",
+"id": "person:Medan",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Persians"
+"preferred_label": "Medan"
 },
 {
 "id": "fauna:Lion",
@@ -16979,6 +16979,13 @@
 ],
 "acai": [
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -16991,13 +16998,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -17032,6 +17032,13 @@
 ],
 "acai": [
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Tribe of Judah"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -17044,13 +17051,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Tribe of Judah"
 }
 ]
 }
@@ -19659,18 +19659,18 @@
 ],
 "acai": [
 {
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Throne"
-},
-{
 "id": "realia:Wool",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wool"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Throne"
 }
 ]
 }
@@ -19705,18 +19705,18 @@
 ],
 "acai": [
 {
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Throne"
-},
-{
 "id": "realia:Wool",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wool"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Throne"
 }
 ]
 }
@@ -19751,18 +19751,18 @@
 ],
 "acai": [
 {
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Throne"
-},
-{
 "id": "realia:Wool",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wool"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Throne"
 }
 ]
 }
@@ -19797,18 +19797,18 @@
 ],
 "acai": [
 {
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Throne"
-},
-{
 "id": "realia:Wool",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wool"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Throne"
 }
 ]
 }
@@ -19843,18 +19843,18 @@
 ],
 "acai": [
 {
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Throne"
-},
-{
 "id": "realia:Wool",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wool"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Throne"
 }
 ]
 }
@@ -19889,18 +19889,18 @@
 ],
 "acai": [
 {
-"id": "realia:Throne",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Throne"
-},
-{
 "id": "realia:Wool",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wool"
+},
+{
+"id": "realia:Throne",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Throne"
 }
 ]
 }
@@ -22646,18 +22646,18 @@
 "preferred_label": "Ulai"
 },
 {
-"id": "place:Elam",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Elam"
-},
-{
 "id": "place:Susa",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Susa"
+},
+{
+"id": "place:Elam",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Elam"
 }
 ]
 }
@@ -23032,13 +23032,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -23051,6 +23044,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -23092,13 +23092,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -23111,6 +23104,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -23152,13 +23152,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -23171,6 +23164,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -23212,13 +23212,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -23231,6 +23224,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -23671,13 +23671,6 @@
 ],
 "acai": [
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -23690,6 +23683,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -23724,13 +23724,6 @@
 ],
 "acai": [
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -23743,6 +23736,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -23940,18 +23940,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Rebel"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Rebel"
 }
 ]
 }
@@ -23986,18 +23986,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Rebel"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Rebel"
 }
 ]
 }
@@ -24032,18 +24032,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Rebel"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Rebel"
 }
 ]
 }
@@ -24880,18 +24880,18 @@
 ],
 "acai": [
 {
-"id": "place:Persia",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Persia"
-},
-{
 "id": "place:Media",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Media"
+},
+{
+"id": "place:Persia",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Persia"
 },
 {
 "id": "fauna:Lamb",
@@ -24940,13 +24940,6 @@
 "preferred_label": "Greece"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -24959,6 +24952,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -25000,13 +25000,6 @@
 "preferred_label": "Greece"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Flock"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
@@ -25019,6 +25012,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Sheep"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Flock"
 }
 ]
 }
@@ -25092,6 +25092,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Complete"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -25104,13 +25111,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Complete"
 }
 ]
 }
@@ -25145,6 +25145,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Complete"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -25157,13 +25164,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Complete"
 }
 ]
 }
@@ -25198,6 +25198,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Complete"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -25210,13 +25217,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Complete"
 }
 ]
 }
@@ -25251,6 +25251,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Complete"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -25263,13 +25270,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Complete"
 }
 ]
 }
@@ -25304,6 +25304,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Complete"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -25316,13 +25323,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Complete"
 }
 ]
 }
@@ -26233,6 +26233,13 @@
 "preferred_label": "Darius"
 },
 {
+"id": "group:Mede",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medes"
+},
+{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -26240,18 +26247,11 @@
 "preferred_label": "Medan"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Ahasuerus"
-},
-{
-"id": "group:Mede",
+"id": "group:Chaldea",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medes"
+"preferred_label": "Chaldeans"
 },
 {
 "id": "place:Chaldea",
@@ -26261,11 +26261,11 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Chaldea",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldeans"
+"preferred_label": "Ahasuerus"
 }
 ]
 }
@@ -26307,6 +26307,13 @@
 "preferred_label": "Darius"
 },
 {
+"id": "group:Mede",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medes"
+},
+{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -26314,18 +26321,11 @@
 "preferred_label": "Medan"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Ahasuerus"
-},
-{
-"id": "group:Mede",
+"id": "group:Chaldea",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medes"
+"preferred_label": "Chaldeans"
 },
 {
 "id": "place:Chaldea",
@@ -26335,11 +26335,11 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Chaldea",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldeans"
+"preferred_label": "Ahasuerus"
 }
 ]
 }
@@ -26381,6 +26381,13 @@
 "preferred_label": "Darius"
 },
 {
+"id": "group:Mede",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medes"
+},
+{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -26388,18 +26395,11 @@
 "preferred_label": "Medan"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Ahasuerus"
-},
-{
-"id": "group:Mede",
+"id": "group:Chaldea",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medes"
+"preferred_label": "Chaldeans"
 },
 {
 "id": "place:Chaldea",
@@ -26409,11 +26409,11 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Chaldea",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldeans"
+"preferred_label": "Ahasuerus"
 }
 ]
 }
@@ -26455,6 +26455,13 @@
 "preferred_label": "Darius"
 },
 {
+"id": "group:Mede",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medes"
+},
+{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -26462,18 +26469,11 @@
 "preferred_label": "Medan"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Ahasuerus"
-},
-{
-"id": "group:Mede",
+"id": "group:Chaldea",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medes"
+"preferred_label": "Chaldeans"
 },
 {
 "id": "place:Chaldea",
@@ -26483,11 +26483,11 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Chaldea",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldeans"
+"preferred_label": "Ahasuerus"
 }
 ]
 }
@@ -26529,6 +26529,13 @@
 "preferred_label": "Darius"
 },
 {
+"id": "group:Mede",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medes"
+},
+{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -26536,18 +26543,11 @@
 "preferred_label": "Medan"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Ahasuerus"
-},
-{
-"id": "group:Mede",
+"id": "group:Chaldea",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Medes"
+"preferred_label": "Chaldeans"
 },
 {
 "id": "place:Chaldea",
@@ -26557,11 +26557,11 @@
 "preferred_label": "Chaldea"
 },
 {
-"id": "group:Chaldea",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Chaldeans"
+"preferred_label": "Ahasuerus"
 }
 ]
 }
@@ -26596,11 +26596,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Word of the Lord"
 },
 {
 "id": "person:Daniel.3",
@@ -26608,6 +26608,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jeremiah"
 },
 {
 "id": "deity:Lord",
@@ -26624,18 +26631,11 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Word of the Lord"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jeremiah"
+"preferred_label": "Jerusalem"
 },
 {
 "id": "realia:Scroll",
@@ -26677,11 +26677,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Word of the Lord"
 },
 {
 "id": "person:Daniel.3",
@@ -26689,6 +26689,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jeremiah"
 },
 {
 "id": "deity:Lord",
@@ -26705,18 +26712,11 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Word of the Lord"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jeremiah"
+"preferred_label": "Jerusalem"
 },
 {
 "id": "realia:Scroll",
@@ -26758,11 +26758,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Word of the Lord"
 },
 {
 "id": "person:Daniel.3",
@@ -26770,6 +26770,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jeremiah"
 },
 {
 "id": "deity:Lord",
@@ -26786,18 +26793,11 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Word of the Lord"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jeremiah"
+"preferred_label": "Jerusalem"
 },
 {
 "id": "realia:Scroll",
@@ -26839,11 +26839,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Jerusalem"
+"preferred_label": "Word of the Lord"
 },
 {
 "id": "person:Daniel.3",
@@ -26851,6 +26851,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Daniel"
+},
+{
+"id": "person:Jeremiah.6",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jeremiah"
 },
 {
 "id": "deity:Lord",
@@ -26867,18 +26874,11 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Word of the Lord"
-},
-{
-"id": "person:Jeremiah.6",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jeremiah"
+"preferred_label": "Jerusalem"
 },
 {
 "id": "realia:Scroll",
@@ -27132,11 +27132,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27151,27 +27172,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27206,11 +27206,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27225,27 +27246,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27280,11 +27280,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27299,27 +27320,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27354,11 +27354,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27373,27 +27394,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27428,11 +27428,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27447,27 +27468,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27502,11 +27502,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27521,27 +27542,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27576,11 +27576,32 @@
 ],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Love"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Covenant"
+},
+{
+"id": "keyterm:Kindness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Kindness"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Fear",
@@ -27595,27 +27616,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Repent"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Kindness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Kindness"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Love"
 }
 ]
 }
@@ -27927,32 +27927,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -27967,6 +27946,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28001,32 +28001,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -28041,6 +28020,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28075,32 +28075,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -28115,6 +28094,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28149,32 +28149,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -28189,6 +28168,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28223,32 +28223,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -28263,6 +28242,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28297,32 +28297,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -28337,6 +28316,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28371,32 +28371,11 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Judah"
-},
-{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Be Unfaithful"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Israel"
 },
 {
 "id": "deity:Lord",
@@ -28411,6 +28390,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Tribe of Judah"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Judah"
 }
 ]
 }
@@ -28445,18 +28445,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "To Sin"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "LORD"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "To Sin"
 }
 ]
 }
@@ -28498,18 +28498,18 @@
 "preferred_label": "Rebel"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Forgive"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -28551,18 +28551,18 @@
 "preferred_label": "Rebel"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Forgive"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -28781,6 +28781,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Instruction"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.6,
@@ -28788,11 +28795,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "keyterm:Instruction",
+"id": "keyterm:Oath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Instruction"
+"preferred_label": "Oath"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Sin",
@@ -28807,20 +28821,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Oath"
 }
 ]
 }
@@ -28855,6 +28855,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Instruction"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.6,
@@ -28862,11 +28869,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "keyterm:Instruction",
+"id": "keyterm:Oath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Instruction"
+"preferred_label": "Oath"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Sin",
@@ -28881,20 +28895,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Oath"
 }
 ]
 }
@@ -28929,6 +28929,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Instruction"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.6,
@@ -28936,11 +28943,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "keyterm:Instruction",
+"id": "keyterm:Oath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Instruction"
+"preferred_label": "Oath"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Sin",
@@ -28955,20 +28969,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Oath"
 }
 ]
 }
@@ -29003,6 +29003,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Instruction"
+},
+{
 "id": "person:Moses",
 "type": "person",
 "confidence": 0.6,
@@ -29010,11 +29017,18 @@
 "preferred_label": "Moses"
 },
 {
-"id": "keyterm:Instruction",
+"id": "keyterm:Oath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Instruction"
+"preferred_label": "Oath"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Sin",
@@ -29029,20 +29043,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Israel"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Oath"
 }
 ]
 }
@@ -29162,20 +29162,6 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Moses"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Instruction"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
@@ -29188,6 +29174,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Passion"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Instruction"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Moses"
 },
 {
 "id": "deity:Lord",
@@ -29243,20 +29243,6 @@
 "preferred_label": "Ask for"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Moses"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Instruction"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
@@ -29269,6 +29255,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Passion"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Instruction"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Moses"
 },
 {
 "id": "deity:Lord",
@@ -29356,6 +29356,13 @@
 ],
 "acai": [
 {
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
@@ -29368,13 +29375,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "LORD"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Egypt"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -29416,6 +29416,13 @@
 ],
 "acai": [
 {
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
@@ -29428,13 +29435,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "LORD"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Egypt"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -29476,6 +29476,13 @@
 ],
 "acai": [
 {
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Egypt"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
@@ -29488,13 +29495,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "LORD"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Egypt"
 },
 {
 "id": "keyterm:ActWickedly",
@@ -29543,18 +29543,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Ardour",
@@ -29603,18 +29603,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Ardour",
@@ -29663,18 +29663,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Ardour",
@@ -29723,18 +29723,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Ardour",
@@ -29783,18 +29783,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Ardour",
@@ -29843,18 +29843,18 @@
 "preferred_label": "Jerusalem"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Sin"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 },
 {
 "id": "keyterm:Ardour",
@@ -30356,18 +30356,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Forgive",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Forgive"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -30402,11 +30402,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Repent",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "keyterm:Supplication",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Repent"
+"preferred_label": "Plea for Mercy"
 },
 {
 "id": "keyterm:Sin",
@@ -30423,18 +30430,11 @@
 "preferred_label": "Israel"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Supplication",
+"id": "keyterm:Repent",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Plea for Mercy"
+"preferred_label": "Repent"
 }
 ]
 }
@@ -30469,11 +30469,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Repent",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
+},
+{
+"id": "keyterm:Supplication",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Repent"
+"preferred_label": "Plea for Mercy"
 },
 {
 "id": "keyterm:Sin",
@@ -30490,18 +30497,11 @@
 "preferred_label": "Israel"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
-"id": "keyterm:Supplication",
+"id": "keyterm:Repent",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Plea for Mercy"
+"preferred_label": "Repent"
 }
 ]
 }
@@ -30681,11 +30681,11 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Understanding",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Understanding"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -30695,11 +30695,11 @@
 "preferred_label": "Have Insight"
 },
 {
-"id": "keyterm:Understanding",
-"type": "keyterm",
+"id": "person:Daniel.3",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Understanding"
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -30741,11 +30741,11 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Understanding",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Understanding"
 },
 {
 "id": "keyterm:HaveInsight",
@@ -30755,11 +30755,11 @@
 "preferred_label": "Have Insight"
 },
 {
-"id": "keyterm:Understanding",
-"type": "keyterm",
+"id": "person:Daniel.3",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Understanding"
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -31031,6 +31031,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31050,13 +31057,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31105,6 +31105,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31124,13 +31131,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31179,6 +31179,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31198,13 +31205,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31253,6 +31253,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31272,13 +31279,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31327,6 +31327,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31346,13 +31353,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31401,6 +31401,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31420,13 +31427,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31475,6 +31475,13 @@
 "preferred_label": "Appease"
 },
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Passion"
+},
+{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -31494,13 +31501,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Complete"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Passion"
 },
 {
 "id": "keyterm:Sin",
@@ -31542,18 +31542,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31595,18 +31595,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31648,18 +31648,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31701,18 +31701,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31754,18 +31754,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31807,18 +31807,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31860,18 +31860,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31913,18 +31913,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -31966,18 +31966,18 @@
 ],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalem"
-},
-{
 "id": "keyterm:HaveInsight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Have Insight"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalem"
 },
 {
 "id": "keyterm:Anointed",
@@ -32784,11 +32784,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Truth",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Truth"
 },
 {
 "id": "person:Cyrus",
@@ -32798,20 +32798,6 @@
 "preferred_label": "Cyrus"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Perceive"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
@@ -32819,11 +32805,25 @@
 "preferred_label": "Persia"
 },
 {
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
+},
+{
 "id": "keyterm:Understanding",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Understanding"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Perceive"
 }
 ]
 }
@@ -32858,11 +32858,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Truth",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Truth"
 },
 {
 "id": "person:Cyrus",
@@ -32872,20 +32872,6 @@
 "preferred_label": "Cyrus"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Perceive"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
@@ -32893,11 +32879,25 @@
 "preferred_label": "Persia"
 },
 {
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
+},
+{
 "id": "keyterm:Understanding",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Understanding"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Perceive"
 }
 ]
 }
@@ -32932,11 +32932,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Truth",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Truth"
 },
 {
 "id": "person:Cyrus",
@@ -32946,20 +32946,6 @@
 "preferred_label": "Cyrus"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Perceive"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
@@ -32967,11 +32953,25 @@
 "preferred_label": "Persia"
 },
 {
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
+},
+{
 "id": "keyterm:Understanding",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Understanding"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Perceive"
 }
 ]
 }
@@ -33006,11 +33006,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Truth",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Truth"
 },
 {
 "id": "person:Cyrus",
@@ -33020,20 +33020,6 @@
 "preferred_label": "Cyrus"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Perceive"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
@@ -33041,11 +33027,25 @@
 "preferred_label": "Persia"
 },
 {
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
+},
+{
 "id": "keyterm:Understanding",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Understanding"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Perceive"
 }
 ]
 }
@@ -33080,11 +33080,11 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
+"id": "keyterm:Truth",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Daniel"
+"preferred_label": "Truth"
 },
 {
 "id": "person:Cyrus",
@@ -33094,20 +33094,6 @@
 "preferred_label": "Cyrus"
 },
 {
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Truth"
-},
-{
-"id": "keyterm:Perceive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Perceive"
-},
-{
 "id": "place:Persia",
 "type": "place",
 "confidence": 0.6,
@@ -33115,11 +33101,25 @@
 "preferred_label": "Persia"
 },
 {
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
+},
+{
 "id": "keyterm:Understanding",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Understanding"
+},
+{
+"id": "keyterm:Perceive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Perceive"
 }
 ]
 }
@@ -33193,18 +33193,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -33239,18 +33239,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -33285,18 +33285,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -33331,18 +33331,18 @@
 ],
 "acai": [
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Vine"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Wine"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Vine"
 }
 ]
 }
@@ -34026,18 +34026,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Majesty",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Majesty"
-},
-{
 "id": "keyterm:Vision",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Vision"
+},
+{
+"id": "keyterm:Majesty",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Majesty"
 },
 {
 "id": "keyterm:Strength",
@@ -34079,18 +34079,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Majesty",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Majesty"
-},
-{
 "id": "keyterm:Vision",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Vision"
+},
+{
+"id": "keyterm:Majesty",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Majesty"
 },
 {
 "id": "keyterm:Strength",
@@ -34132,18 +34132,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Majesty",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Majesty"
-},
-{
 "id": "keyterm:Vision",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Vision"
+},
+{
+"id": "keyterm:Majesty",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Majesty"
 },
 {
 "id": "keyterm:Strength",
@@ -34423,13 +34423,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -34442,6 +34435,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Fear"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -34483,13 +34483,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -34502,6 +34495,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Fear"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -34543,13 +34543,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -34562,6 +34555,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Fear"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -34603,13 +34603,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -34622,6 +34615,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Fear"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -34663,13 +34663,6 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -34682,6 +34675,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Fear"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 }
 ]
 }
@@ -35839,18 +35839,18 @@
 "preferred_label": "Darius"
 },
 {
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medan"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 },
 {
 "id": "realia:Fortress",
@@ -35899,18 +35899,18 @@
 "preferred_label": "Darius"
 },
 {
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medan"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 },
 {
 "id": "realia:Fortress",
@@ -35959,18 +35959,18 @@
 "preferred_label": "Darius"
 },
 {
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medan"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 },
 {
 "id": "realia:Fortress",
@@ -36019,18 +36019,18 @@
 "preferred_label": "Darius"
 },
 {
-"id": "person:Medan",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Medan"
-},
-{
 "id": "group:Mede",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Medes"
+},
+{
+"id": "person:Medan",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Medan"
 },
 {
 "id": "realia:Fortress",
@@ -36072,18 +36072,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36125,18 +36125,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36178,18 +36178,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36231,18 +36231,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36284,18 +36284,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36337,18 +36337,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36390,18 +36390,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36443,18 +36443,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36496,18 +36496,18 @@
 ],
 "acai": [
 {
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Greece"
-},
-{
 "id": "keyterm:Truth",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Truth"
+},
+{
+"id": "place:Greece",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Greece"
 },
 {
 "id": "place:Persia",
@@ -36976,18 +36976,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Fairness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Fairness"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Strength"
+},
+{
+"id": "keyterm:Fairness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Fairness"
 }
 ]
 }
@@ -37022,18 +37022,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Fairness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Fairness"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Strength"
+},
+{
+"id": "keyterm:Fairness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Fairness"
 }
 ]
 }
@@ -37068,18 +37068,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Fairness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Fairness"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Strength"
+},
+{
+"id": "keyterm:Fairness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Fairness"
 }
 ]
 }
@@ -37114,18 +37114,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Fairness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Fairness"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Strength"
+},
+{
+"id": "keyterm:Fairness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Fairness"
 }
 ]
 }
@@ -37160,18 +37160,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Fairness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Fairness"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Strength"
+},
+{
+"id": "keyterm:Fairness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Fairness"
 }
 ]
 }
@@ -37206,18 +37206,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Fairness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Fairness"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Strength"
+},
+{
+"id": "keyterm:Fairness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Fairness"
 }
 ]
 }
@@ -37369,13 +37369,6 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -37383,11 +37376,11 @@
 "preferred_label": "Egypt"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Money"
+"preferred_label": "LORD"
 },
 {
 "id": "realia:MoltenImage",
@@ -37395,6 +37388,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Molten Image"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Money"
 }
 ]
 }
@@ -37429,13 +37429,6 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -37443,11 +37436,11 @@
 "preferred_label": "Egypt"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Money"
+"preferred_label": "LORD"
 },
 {
 "id": "realia:MoltenImage",
@@ -37455,6 +37448,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Molten Image"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Money"
 }
 ]
 }
@@ -37489,13 +37489,6 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -37503,11 +37496,11 @@
 "preferred_label": "Egypt"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Money"
+"preferred_label": "LORD"
 },
 {
 "id": "realia:MoltenImage",
@@ -37515,6 +37508,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Molten Image"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Money"
 }
 ]
 }
@@ -37549,13 +37549,6 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -37563,11 +37556,11 @@
 "preferred_label": "Egypt"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Money"
+"preferred_label": "LORD"
 },
 {
 "id": "realia:MoltenImage",
@@ -37575,6 +37568,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Molten Image"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Money"
 }
 ]
 }
@@ -40552,6 +40552,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Covenant"
+},
+{
 "id": "place:Cyprus",
 "type": "place",
 "confidence": 0.6,
@@ -40564,13 +40571,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Covenant"
 },
 {
 "id": "realia:Ship",
@@ -40612,6 +40612,13 @@
 ],
 "acai": [
 {
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Covenant"
+},
+{
 "id": "place:Cyprus",
 "type": "place",
 "confidence": 0.6,
@@ -40624,13 +40631,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Perceive"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Covenant"
 },
 {
 "id": "realia:Ship",
@@ -40672,18 +40672,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "To Dishonor"
-},
-{
 "id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Detested Thing"
+},
+{
+"id": "keyterm:Dishonor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "To Dishonor"
 },
 {
 "id": "realia:Image",
@@ -40732,18 +40732,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "To Dishonor"
-},
-{
 "id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Detested Thing"
+},
+{
+"id": "keyterm:Dishonor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "To Dishonor"
 },
 {
 "id": "realia:Image",
@@ -40792,18 +40792,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Dishonor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "To Dishonor"
-},
-{
 "id": "keyterm:DetestedThing",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Detested Thing"
+},
+{
+"id": "keyterm:Dishonor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "To Dishonor"
 },
 {
 "id": "realia:Image",
@@ -40852,11 +40852,11 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "keyterm:Covenant",
@@ -40866,11 +40866,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "To Act Wickedly"
+"preferred_label": "LORD"
 }
 ]
 }
@@ -40905,11 +40905,11 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "keyterm:Covenant",
@@ -40919,11 +40919,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "To Act Wickedly"
+"preferred_label": "LORD"
 }
 ]
 }
@@ -40958,11 +40958,11 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "keyterm:Covenant",
@@ -40972,11 +40972,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "To Act Wickedly"
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41011,11 +41011,11 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "keyterm:Covenant",
@@ -41025,11 +41025,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "To Act Wickedly"
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41064,11 +41064,11 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "keyterm:Covenant",
@@ -41078,11 +41078,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "To Act Wickedly"
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41117,11 +41117,11 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:ActWickedly",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "LORD"
+"preferred_label": "To Act Wickedly"
 },
 {
 "id": "keyterm:Covenant",
@@ -41131,11 +41131,11 @@
 "preferred_label": "Covenant"
 },
 {
-"id": "keyterm:ActWickedly",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "To Act Wickedly"
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41610,18 +41610,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Delight"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41656,18 +41656,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Delight"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41702,18 +41702,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Delight"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41748,18 +41748,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Delight"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41794,18 +41794,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Delight"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -41840,18 +41840,18 @@
 ],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "LORD"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Delight"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "LORD"
 }
 ]
 }
@@ -42031,18 +42031,18 @@
 "preferred_label": "Bring Honor and Glory on Oneself"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Money"
-},
-{
 "id": "realia:Fortress",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Fortress"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Money"
 }
 ]
 }
@@ -42084,18 +42084,18 @@
 "preferred_label": "Bring Honor and Glory on Oneself"
 },
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Money"
-},
-{
 "id": "realia:Fortress",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Fortress"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Money"
 }
 ]
 }
@@ -42268,18 +42268,18 @@
 ],
 "acai": [
 {
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Chariot"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Ship"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Chariot"
 }
 ]
 }
@@ -42314,18 +42314,18 @@
 ],
 "acai": [
 {
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Chariot"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Ship"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Chariot"
 }
 ]
 }
@@ -42360,18 +42360,18 @@
 ],
 "acai": [
 {
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "Chariot"
-},
-{
 "id": "realia:Ship",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "Ship"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "Chariot"
 }
 ]
 }
@@ -42406,6 +42406,13 @@
 ],
 "acai": [
 {
+"id": "place:Ammon",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Ammon"
+},
+{
 "id": "group:Ammon",
 "type": "group",
 "confidence": 0.6,
@@ -42418,13 +42425,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Moab"
-},
-{
-"id": "place:Ammon",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Ammon"
 },
 {
 "id": "place:Edom",
@@ -42544,18 +42544,18 @@
 ],
 "acai": [
 {
+"id": "place:Libya",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Libya"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Egypt"
-},
-{
-"id": "group:Cush",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Cushites"
 },
 {
 "id": "place:Cush.2",
@@ -42565,11 +42565,11 @@
 "preferred_label": "Cush"
 },
 {
-"id": "place:Libya",
-"type": "place",
+"id": "group:Cush",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Libya"
+"preferred_label": "Cushites"
 },
 {
 "id": "realia:Money",
@@ -42611,18 +42611,18 @@
 ],
 "acai": [
 {
+"id": "place:Libya",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Libya"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Egypt"
-},
-{
-"id": "group:Cush",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Cushites"
 },
 {
 "id": "place:Cush.2",
@@ -42632,11 +42632,11 @@
 "preferred_label": "Cush"
 },
 {
-"id": "place:Libya",
-"type": "place",
+"id": "group:Cush",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Libya"
+"preferred_label": "Cushites"
 },
 {
 "id": "realia:Money",
@@ -43648,18 +43648,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Intention",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Intention"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Scroll",
@@ -43701,18 +43701,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Intention",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Intention"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Scroll",
@@ -43754,18 +43754,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Intention",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Intention"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Scroll",
@@ -43807,18 +43807,18 @@
 ],
 "acai": [
 {
-"id": "person:Daniel.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Daniel"
-},
-{
 "id": "keyterm:Intention",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Intention"
+},
+{
+"id": "person:Daniel.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Daniel"
 },
 {
 "id": "realia:Scroll",
@@ -44664,18 +44664,18 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:HaveInsight",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Have Insight"
-},
-{
 "id": "keyterm:ActWickedly",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Act Wickedly"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Have Insight"
 }
 ]
 }
@@ -44717,18 +44717,18 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:HaveInsight",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Have Insight"
-},
-{
 "id": "keyterm:ActWickedly",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Act Wickedly"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Have Insight"
 }
 ]
 }
@@ -44770,18 +44770,18 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:HaveInsight",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Have Insight"
-},
-{
 "id": "keyterm:ActWickedly",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Act Wickedly"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Have Insight"
 }
 ]
 }
@@ -44823,18 +44823,18 @@
 "preferred_label": "Perceive"
 },
 {
-"id": "keyterm:HaveInsight",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Have Insight"
-},
-{
 "id": "keyterm:ActWickedly",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "To Act Wickedly"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Have Insight"
 }
 ]
 }
