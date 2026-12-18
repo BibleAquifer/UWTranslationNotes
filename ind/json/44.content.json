@@ -258,18 +258,18 @@
 "preferred_label": "orang pilihan"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "memerintahkan"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Roh Kudus"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "memerintahkan"
 }
 ]
 }
@@ -311,18 +311,18 @@
 "preferred_label": "orang pilihan"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "memerintahkan"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Roh Kudus"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "memerintahkan"
 }
 ]
 }
@@ -357,18 +357,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "berdoa"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Roh Kudus"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "berdoa"
 }
 ]
 }
@@ -410,18 +410,18 @@
 "preferred_label": "Seleukia"
 },
 {
-"id": "place:Cyprus",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Siprus"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Roh Kudus"
+},
+{
+"id": "place:Cyprus",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Siprus"
 }
 ]
 }
@@ -525,11 +525,11 @@
 ],
 "acai": [
 {
-"id": "person:Paul",
+"id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Paulus"
+"preferred_label": "Yesus"
 },
 {
 "id": "keyterm:Name",
@@ -539,11 +539,11 @@
 "preferred_label": "nama"
 },
 {
-"id": "person:Jesus.2",
+"id": "person:Paul",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Yesus"
+"preferred_label": "Paulus"
 }
 ]
 }
@@ -616,11 +616,18 @@
 ],
 "acai": [
 {
-"id": "person:Paul",
-"type": "person",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Paulus"
+"preferred_label": "TUHAN"
+},
+{
+"id": "keyterm:Live.3",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "hidup"
 },
 {
 "id": "keyterm:Good",
@@ -630,13 +637,6 @@
 "preferred_label": "baik"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "TUHAN"
-},
-{
 "id": "keyterm:Conscience",
 "type": "keyterm",
 "confidence": 0.6,
@@ -644,11 +644,11 @@
 "preferred_label": "hati nurani"
 },
 {
-"id": "keyterm:Live.3",
-"type": "keyterm",
+"id": "person:Paul",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "hidup"
+"preferred_label": "Paulus"
 }
 ]
 }
