@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>unfoldingWord® Translation Notes</b> © 2022 unfoldingWord. Released under CC BY-SA 4.0 license. <cite>unfoldingWord® Translation Notes</cite> has been adapted in the following languages: Tok Pisin, Arabic (عربي), French (Français), Hindi (हिंदी), Indonesian (Bahasa Indonesia), Portuguese (Português), Russian (Русский), Spanish (Español), Swahili (Kiswahili), and Simplified Chinese (简体中文) from <cite>unfoldingWord® Translation Notes</cite> © 2022 unfoldingWord. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "UWTranslationNotes",
-"date_created": "2026-12-09",
+"date_created": "2026-12-18",
 "language": "spa",
 "localizations": [
 "eng",
@@ -51,7 +51,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-09T17:03:49.426079"
+"dateCreated": "2026-12-18T06:29:14.832733"
 },
 "idAuthorities": {
 "aquifer": {
@@ -65,7 +65,7 @@
 "primary": {
 "aquifer": {
 "UWTranslationNotes": {
-"timestamp": "2026-12-09T17:03:49.426079"
+"timestamp": "2026-12-18T06:29:14.832733"
 }
 }
 },
@@ -97,12 +97,24 @@
 "ingredients": {
 "json/01.content.json": {
 "mimeType": "text/json",
-"size": 16221,
+"size": 28530,
 "scope": {
 "GEN": [
 "Génesis - Introducción",
 "Génesis - Capítulo 1 Introducción",
-"Génesis 21:26 (#5)"
+"Génesis 12:17 (#1)",
+"Génesis 18:3 (#2)",
+"Génesis 20:3 (#1)",
+"Génesis 20:18 (#2)",
+"Génesis 21:26 (#5)",
+"Génesis 23:6 (#1)",
+"Génesis 23:15 (#1)",
+"Génesis 24:18 (#1)",
+"Génesis 32:24 (#2)",
+"Génesis 32:29 (#1)",
+"Génesis 40:13 (#2)",
+"Génesis 40:14 (#3)",
+"Génesis 40:17 (#2)"
 ]
 }
 },
@@ -18051,7 +18063,7 @@
 },
 "json/44.content.json": {
 "mimeType": "text/json",
-"size": 3735905,
+"size": 3737160,
 "scope": {
 "ACT": [
 "Hechos 1:1 (#1)",
@@ -20842,6 +20854,7 @@
 "Hechos 20:38 (#1)",
 "Hechos 20:38 (#2)",
 "Hechos 20:38 (#3)",
+"Hechos 21:8 (#2)",
 "Hechos 22:13 (#5)",
 "Hechos 23:1 (#1)",
 "Hechos 23:1 (#2)",
@@ -20871,11 +20884,24 @@
 ]
 }
 },
+"json/47.content.json": {
+"mimeType": "text/json",
+"size": 3436,
+"scope": {
+"2CO": [
+"2 Corintios 8:15 (#1)",
+"2 Corintios 8:23 (#3)",
+"2 Corintios 9:5 (#1)"
+]
+}
+},
 "json/51.content.json": {
 "mimeType": "text/json",
-"size": 1055,
+"size": 3509,
 "scope": {
 "COL": [
+"Colosenses 1:1 (#2)",
+"Colosenses 1:1 (#1)",
 "Colosenses 1:1 (#2)"
 ]
 }
@@ -21228,7 +21254,7 @@
 },
 "md/01.content.md": {
 "mimeType": "text/markdown",
-"size": 14559,
+"size": 20472,
 "scope": {
 "GEN": []
 }
@@ -21252,6 +21278,13 @@
 "size": 4176,
 "scope": {
 "1TH": []
+}
+},
+"md/47.content.md": {
+"mimeType": "text/markdown",
+"size": 2284,
+"scope": {
+"2CO": []
 }
 },
 "md/40.content.md": {
@@ -21319,7 +21352,7 @@
 },
 "md/44.content.md": {
 "mimeType": "text/markdown",
-"size": 1856896,
+"size": 1857419,
 "scope": {
 "ACT": []
 }
@@ -21347,7 +21380,7 @@
 },
 "md/51.content.md": {
 "mimeType": "text/markdown",
-"size": 1050,
+"size": 2449,
 "scope": {
 "COL": []
 }
@@ -21368,7 +21401,7 @@
 },
 "docx/01.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 48530
+"size": 50136
 },
 "docx/02.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -21432,15 +21465,19 @@
 },
 "docx/44.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 415516
+"size": 415664
 },
 "docx/45.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 "size": 44048
 },
+"docx/47.content.docx": {
+"mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+"size": 42584
+},
 "docx/51.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 42118
+"size": 42665
 },
 "docx/52.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -21480,7 +21517,7 @@
 },
 "pdf/01.content.pdf": {
 "mimeType": "application/pdf",
-"size": 101621
+"size": 123730
 },
 "pdf/02.content.pdf": {
 "mimeType": "application/pdf",
@@ -21544,15 +21581,19 @@
 },
 "pdf/44.content.pdf": {
 "mimeType": "application/pdf",
-"size": 6113091
+"size": 6114773
 },
 "pdf/45.content.pdf": {
 "mimeType": "application/pdf",
 "size": 60888
 },
+"pdf/47.content.pdf": {
+"mimeType": "application/pdf",
+"size": 32683
+},
 "pdf/51.content.pdf": {
 "mimeType": "application/pdf",
-"size": 27514
+"size": 31705
 },
 "pdf/52.content.pdf": {
 "mimeType": "application/pdf",
@@ -825841,6 +825882,642 @@
 "content_id": 570098,
 "language": "zht",
 "title": "使徒行傳 28:27 (#9)"
+}
+}
+},
+"527179": {
+"content_id": "527179",
+"reference_id": 158631,
+"index_reference": "47008015",
+"localizations": {
+"eng": {
+"content_id": 243890,
+"language": "eng",
+"title": "2 Corinthians 8:15 (#1)"
+},
+"arb": {
+"content_id": 666570,
+"language": "arb",
+"title": "2 كورنثوس 8: 15 (#1)"
+},
+"hin": {
+"content_id": 399240,
+"language": "hin",
+"title": "2 कुरिन्थियों 8:15 (#1)"
+},
+"ind": {
+"content_id": 714674,
+"language": "ind",
+"title": "2 Korintus 8:15 (#1)"
+},
+"por": {
+"content_id": 659675,
+"language": "por",
+"title": "2 Coríntios 8.15 (#1)"
+},
+"guj": {
+"content_id": 887236,
+"language": "guj",
+"title": "કરિંથીઓને પાઉલ પ્રેરીતનો બીજો પત્ર 8:15 (#1)"
+}
+}
+},
+"527246": {
+"content_id": "527246",
+"reference_id": 158713,
+"index_reference": "47009005",
+"localizations": {
+"eng": {
+"content_id": 243972,
+"language": "eng",
+"title": "2 Corinthians 9:5 (#1)"
+},
+"arb": {
+"content_id": 666652,
+"language": "arb",
+"title": "2 كورنثوس 9: 5 (#1)"
+},
+"fra": {
+"content_id": 974984,
+"language": "fra",
+"title": "2 Corinthiens 9:5 (#1)"
+},
+"hin": {
+"content_id": 399322,
+"language": "hin",
+"title": "2 कुरिन्थियों 9:5 (#1)"
+},
+"ind": {
+"content_id": 714756,
+"language": "ind",
+"title": "2 Korintus 9:5 (#1)"
+},
+"por": {
+"content_id": 659757,
+"language": "por",
+"title": "2 Coríntios 9.5 (#1)"
+},
+"guj": {
+"content_id": 887319,
+"language": "guj",
+"title": "કરિંથીઓને પાઉલ પ્રેરીતનો બીજો પત્ર 9:5 (#1)"
+}
+}
+},
+"527749": {
+"content_id": "527749",
+"reference_id": 159217,
+"index_reference": "51001001",
+"localizations": {
+"eng": {
+"content_id": 244476,
+"language": "eng",
+"title": "Colossians 1:1 (#1)"
+},
+"arb": {
+"content_id": 725442,
+"language": "arb",
+"title": "كولوسي 1: 1 (#1)"
+},
+"hin": {
+"content_id": 404141,
+"language": "hin",
+"title": "कुलुस्सियों 1:1 (#1)"
+},
+"ind": {
+"content_id": 671675,
+"language": "ind",
+"title": "Kolose 1:1 (#1)"
+},
+"por": {
+"content_id": 660723,
+"language": "por",
+"title": "Colossenses 1.1 (#1)"
+},
+"zht": {
+"content_id": 620004,
+"language": "zht",
+"title": "歌羅西書 1:1 (#1)"
+},
+"guj": {
+"content_id": 888954,
+"language": "guj",
+"title": "ક્લોસ્સીઓને પાઉલ પ્રેરીતનો પત્ર 1:1 (#1)"
+}
+}
+},
+"527767": {
+"content_id": "527767",
+"reference_id": 159218,
+"index_reference": "51001001",
+"localizations": {
+"eng": {
+"content_id": 244477,
+"language": "eng",
+"title": "Colossians 1:1 (#2)"
+},
+"arb": {
+"content_id": 725443,
+"language": "arb",
+"title": "كولوسي 1: 1 (#2)"
+},
+"hin": {
+"content_id": 404142,
+"language": "hin",
+"title": "कुलुस्सियों 1:1 (#2)"
+},
+"ind": {
+"content_id": 671676,
+"language": "ind",
+"title": "Kolose 1:1 (#2)"
+},
+"por": {
+"content_id": 660724,
+"language": "por",
+"title": "Colossenses 1.1 (#2)"
+},
+"zht": {
+"content_id": 620005,
+"language": "zht",
+"title": "歌羅西書 1:1 (#2)"
+},
+"guj": {
+"content_id": 888955,
+"language": "guj",
+"title": "ક્લોસ્સીઓને પાઉલ પ્રેરીતનો પત્ર 1:1 (#2)"
+}
+}
+},
+"527226": {
+"content_id": "527226",
+"reference_id": 158679,
+"index_reference": "47008023",
+"localizations": {
+"eng": {
+"content_id": 243938,
+"language": "eng",
+"title": "2 Corinthians 8:23 (#3)"
+},
+"arb": {
+"content_id": 666618,
+"language": "arb",
+"title": "2 كورنثوس 8: 23 (#3)"
+},
+"hin": {
+"content_id": 399288,
+"language": "hin",
+"title": "2 कुरिन्थियों 8:23 (#3)"
+},
+"ind": {
+"content_id": 714722,
+"language": "ind",
+"title": "2 Korintus 8:23 (#3)"
+},
+"por": {
+"content_id": 659723,
+"language": "por",
+"title": "2 Coríntios 8.23 (#3)"
+},
+"guj": {
+"content_id": 887284,
+"language": "guj",
+"title": "કરિંથીઓને પાઉલ પ્રેરીતનો બીજો પત્ર 8:23 (#3)"
+}
+}
+},
+"539125": {
+"content_id": "539125",
+"reference_id": 170686,
+"index_reference": "01012017",
+"localizations": {
+"arb": {
+"content_id": 423679,
+"language": "arb",
+"title": "تكوين 12: 17 (#1)"
+},
+"fra": {
+"content_id": 360732,
+"language": "fra",
+"title": "Genèse 12.17 (#1)"
+},
+"hin": {
+"content_id": 371427,
+"language": "hin",
+"title": "उत्पत्ति 12:17 (#1)"
+},
+"por": {
+"content_id": 482919,
+"language": "por",
+"title": "Gênesis 12.17 (#1)"
+},
+"zht": {
+"content_id": 652260,
+"language": "zht",
+"title": "創世記 12:17 (#1)"
+}
+}
+},
+"539653": {
+"content_id": "539653",
+"reference_id": 171214,
+"index_reference": "01018003",
+"localizations": {
+"eng": {
+"content_id": 264794,
+"language": "eng",
+"title": "Genesis 18:3 (#2)"
+},
+"arb": {
+"content_id": 424207,
+"language": "arb",
+"title": "التكوين 18: 3 (#2)"
+},
+"fra": {
+"content_id": 361260,
+"language": "fra",
+"title": "Genèse 18.3 (#2)"
+},
+"hin": {
+"content_id": 371955,
+"language": "hin",
+"title": "उत्पत्ति 18:3 (#2)"
+},
+"por": {
+"content_id": 483447,
+"language": "por",
+"title": "Gênesis 18.3 (#2)"
+},
+"zht": {
+"content_id": 652788,
+"language": "zht",
+"title": "創世記 18:3 (#2)"
+}
+}
+},
+"539997": {
+"content_id": "539997",
+"reference_id": 171578,
+"index_reference": "01020003",
+"localizations": {
+"eng": {
+"content_id": 265158,
+"language": "eng",
+"title": "Genesis 20:3 (#1)"
+},
+"arb": {
+"content_id": 424571,
+"language": "arb",
+"title": "التكوين 20: 3 (#1)"
+},
+"fra": {
+"content_id": 361624,
+"language": "fra",
+"title": "Genèse 20.3 (#1)"
+},
+"hin": {
+"content_id": 372319,
+"language": "hin",
+"title": "उत्पत्ति 20:3 (#1)"
+},
+"por": {
+"content_id": 483811,
+"language": "por",
+"title": "Gênesis 20.3 (#1)"
+},
+"zht": {
+"content_id": 653152,
+"language": "zht",
+"title": "創世記 20:3 (#1)"
+}
+}
+},
+"540083": {
+"content_id": "540083",
+"reference_id": 171656,
+"index_reference": "01020018",
+"localizations": {
+"eng": {
+"content_id": 265236,
+"language": "eng",
+"title": "Genesis 20:18 (#2)"
+},
+"arb": {
+"content_id": 424649,
+"language": "arb",
+"title": "التكوين 20: 18 (#2)"
+},
+"fra": {
+"content_id": 361702,
+"language": "fra",
+"title": "Genèse 20.18 (#2)"
+},
+"hin": {
+"content_id": 372397,
+"language": "hin",
+"title": "उत्पत्ति 20:18 (#2)"
+},
+"por": {
+"content_id": 483889,
+"language": "por",
+"title": "Gênesis 20.18 (#2)"
+},
+"zht": {
+"content_id": 653230,
+"language": "zht",
+"title": "創世記 20:18 (#2)"
+}
+}
+},
+"540334": {
+"content_id": "540334",
+"reference_id": 171910,
+"index_reference": "01023006",
+"localizations": {
+"arb": {
+"content_id": 424903,
+"language": "arb",
+"title": "التكوين 23: 6 (#1)"
+},
+"fra": {
+"content_id": 361956,
+"language": "fra",
+"title": "Genèse 23.6 (#1)"
+},
+"hin": {
+"content_id": 372651,
+"language": "hin",
+"title": "उत्पत्ति 23:6 (#1)"
+},
+"por": {
+"content_id": 484143,
+"language": "por",
+"title": "Gênesis 23.6 (#1)"
+},
+"zht": {
+"content_id": 919326,
+"language": "zht",
+"title": "創世記 23:6（#1）"
+}
+}
+},
+"540374": {
+"content_id": "540374",
+"reference_id": 171950,
+"index_reference": "01023015",
+"localizations": {
+"eng": {
+"content_id": 265530,
+"language": "eng",
+"title": "Genesis 23:15 (#1)"
+},
+"arb": {
+"content_id": 424943,
+"language": "arb",
+"title": "التكوين 23: 15 (#1)"
+},
+"fra": {
+"content_id": 361996,
+"language": "fra",
+"title": "Genèse 23.15 (#1)"
+},
+"hin": {
+"content_id": 372691,
+"language": "hin",
+"title": "उत्पत्ति 23:15 (#1)"
+},
+"por": {
+"content_id": 484183,
+"language": "por",
+"title": "Gênesis 23.15 (#1)"
+},
+"zht": {
+"content_id": 919366,
+"language": "zht",
+"title": "創世記 23:15（#1）"
+}
+}
+},
+"540491": {
+"content_id": "540491",
+"reference_id": 172062,
+"index_reference": "01024018",
+"localizations": {
+"eng": {
+"content_id": 265642,
+"language": "eng",
+"title": "Genesis 24:18 (#1)"
+},
+"arb": {
+"content_id": 425055,
+"language": "arb",
+"title": "التكوين 24: 18 (#1)"
+},
+"fra": {
+"content_id": 362108,
+"language": "fra",
+"title": "Genèse 24.18 (#1)"
+},
+"hin": {
+"content_id": 372803,
+"language": "hin",
+"title": "उत्पत्ति 24:18 (#1)"
+},
+"por": {
+"content_id": 484295,
+"language": "por",
+"title": "Gênesis 24.18 (#1)"
+}
+}
+},
+"541380": {
+"content_id": "541380",
+"reference_id": 173335,
+"index_reference": "01032024",
+"localizations": {
+"eng": {
+"content_id": 266915,
+"language": "eng",
+"title": "Genesis 32:24 (#2)"
+},
+"arb": {
+"content_id": 426328,
+"language": "arb",
+"title": "تكوين 32: 24 (#2)"
+},
+"fra": {
+"content_id": 363381,
+"language": "fra",
+"title": "Genèse 32.24 (#2)"
+},
+"hin": {
+"content_id": 374076,
+"language": "hin",
+"title": "उत्पत्ति 32:24 (#2)"
+},
+"por": {
+"content_id": 485568,
+"language": "por",
+"title": "Gênesis 32.24 (#2)"
+}
+}
+},
+"541765": {
+"content_id": "541765",
+"reference_id": 173354,
+"index_reference": "01032029",
+"localizations": {
+"eng": {
+"content_id": 266934,
+"language": "eng",
+"title": "Genesis 32:29 (#1)"
+},
+"arb": {
+"content_id": 426347,
+"language": "arb",
+"title": "التكوين 32: 29 (#1)"
+},
+"fra": {
+"content_id": 363400,
+"language": "fra",
+"title": "Genèse 32.29 (#1)"
+},
+"hin": {
+"content_id": 374095,
+"language": "hin",
+"title": "उत्पत्ति 32:29 (#1)"
+},
+"por": {
+"content_id": 485587,
+"language": "por",
+"title": "Gênesis 32.29 (#1)"
+}
+}
+},
+"542556": {
+"content_id": "542556",
+"reference_id": 174112,
+"index_reference": "01040013",
+"localizations": {
+"arb": {
+"content_id": 427105,
+"language": "arb",
+"title": "تكوين 40: 13 (#2)"
+},
+"fra": {
+"content_id": 364158,
+"language": "fra",
+"title": "Genèse 40.13 (#2)"
+},
+"hin": {
+"content_id": 374853,
+"language": "hin",
+"title": "उत्पत्ति 40:13 (#2)"
+},
+"por": {
+"content_id": 486345,
+"language": "por",
+"title": "Gênesis 40.13 (#2)"
+}
+}
+},
+"542173": {
+"content_id": "542173",
+"reference_id": 174119,
+"index_reference": "01040014",
+"localizations": {
+"eng": {
+"content_id": 267699,
+"language": "eng",
+"title": "Genesis 40:14 (#3)"
+},
+"arb": {
+"content_id": 427112,
+"language": "arb",
+"title": "تكوين 40: 14 (#3)"
+},
+"fra": {
+"content_id": 364165,
+"language": "fra",
+"title": "Genèse 40.14 (#3)"
+},
+"hin": {
+"content_id": 374860,
+"language": "hin",
+"title": "उत्पत्ति 40:14 (#3)"
+},
+"por": {
+"content_id": 486352,
+"language": "por",
+"title": "Gênesis 40.14 (#3)"
+}
+}
+},
+"542576": {
+"content_id": "542576",
+"reference_id": 174132,
+"index_reference": "01040017",
+"localizations": {
+"eng": {
+"content_id": 267712,
+"language": "eng",
+"title": "Genesis 40:17 (#2)"
+},
+"arb": {
+"content_id": 427125,
+"language": "arb",
+"title": "التكوين 40: 17 (#2)"
+},
+"fra": {
+"content_id": 364178,
+"language": "fra",
+"title": "Genèse 40.17 (#2)"
+},
+"hin": {
+"content_id": 374873,
+"language": "hin",
+"title": "उत्पत्ति 40:17 (#2)"
+},
+"por": {
+"content_id": 486365,
+"language": "por",
+"title": "Gênesis 40.17 (#2)"
+}
+}
+},
+"515658": {
+"content_id": "515658",
+"reference_id": 139461,
+"index_reference": "44021008",
+"localizations": {
+"eng": {
+"content_id": 209988,
+"language": "eng",
+"title": "Acts 21:8 (#2)"
+},
+"arb": {
+"content_id": 330690,
+"language": "arb",
+"title": "أعمال الرسل 21: 8 (#2)"
+},
+"fra": {
+"content_id": 918637,
+"language": "fra",
+"title": "Actes 21.8 (#2)"
+},
+"hin": {
+"content_id": 378982,
+"language": "hin",
+"title": "प्रेरितों के काम 21:8 (#2)"
+},
+"por": {
+"content_id": 312552,
+"language": "por",
+"title": "Atos 21.8 (#2)"
+},
+"zht": {
+"content_id": 569435,
+"language": "zht",
+"title": "使徒行傳 21:8 (#2)"
 }
 }
 }

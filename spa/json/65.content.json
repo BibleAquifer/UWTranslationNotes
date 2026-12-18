@@ -29,6 +29,13 @@
 ],
 "acai": [
 {
+"id": "person:Adam",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Adán"
+},
+{
 "id": "person:Enoch.2",
 "type": "person",
 "confidence": 0.6,
@@ -36,11 +43,11 @@
 "preferred_label": "Enoc"
 },
 {
-"id": "person:Adam",
-"type": "person",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Adán"
+"preferred_label": "profetizar"
 },
 {
 "id": "deity:Lord",
@@ -55,13 +62,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "santo"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "profetizar"
 }
 ]
 }
